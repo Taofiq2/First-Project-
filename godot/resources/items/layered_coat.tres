@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="1_item"]
+
+[resource]
+script = ExtResource("1_item")
+id = &"layered_coat"
+display_name = "Layered Coat"
+description = "Patched canvas outerwear providing armor rating and cold insulation."
+category = 5
+max_stack = 1
+weight = 2.0
+base_value = 26
+max_durability = 100
+armor_rating = 14.0
+insulation_warmth = 6.0

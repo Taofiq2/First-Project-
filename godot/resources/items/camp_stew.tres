@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="1_item"]
+
+[resource]
+script = ExtResource("1_item")
+id = &"camp_stew"
+display_name = "Camp Stew"
+description = "Warm hearty meal that restores hunger, thirst, health, and body warmth."
+category = 1
+max_stack = 12
+weight = 0.5
+base_value = 14
+scarcity_factor = 1.0
+health_restore = 18.0
+hunger_restore = 46.0
+thirst_restore = 22.0
+warmth_bonus = 2.5

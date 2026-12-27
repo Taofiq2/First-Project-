@@ -1,0 +1,26 @@
+; Engine configuration file.
+; Project Eclipse — Core Survival & Inventory Vertical Slice (Godot 4.3+)
+
+config_version=5
+
+[application]
+
+config/name="Project Eclipse"
+config/description="Open-world post-collapse survival RPG featuring modular survival stats and data-driven inventory management."
+run/main_scene="res://scenes/survival_demo.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+
+[autoload]
+
+EventBus="*res://scripts/core/event_bus.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true

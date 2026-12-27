@@ -1,0 +1,6 @@
+{
+  "name": "Project Eclipse",
+  "description": "A playable 3D open-world survival RPG set 80 years after a technological collapse, featuring dynamic weather, crafting, building, autonomous NPC factions, trading, quests, and persistent saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

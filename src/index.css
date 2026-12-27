@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Impact", sans-serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-ash-950: #0d1113;
+  --color-ash-900: #141a1d;
+  --color-ash-800: #1d2529;
+  --color-ash-700: #2b363b;
+  --color-bone-100: #ece6da;
+  --color-bone-300: #bfb7a7;
+  --color-bone-500: #857e72;
+  --color-amber-eclipse: #d9822b;
+  --color-amber-bright: #f0a449;
+  --color-moss: #5d8a5a;
+  --color-rust: #c44a3a;
+  --color-frost: #6da7bd;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: var(--font-body);
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0d1113;
+  color: #ece6da;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9), 0 0 6px rgba(0, 0, 0, 0.6);
+}
+
+.eclipse-panel {
+  background-color: rgba(16, 21, 24, 0.94);
+  border: 1px solid rgba(236, 230, 218, 0.14);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.62);
+}
+
+.eclipse-slot {
+  background-color: rgba(12, 16, 18, 0.84);
+  border: 1px solid rgba(236, 230, 218, 0.16);
+}
+
+.eclipse-slot-active {
+  background-color: rgba(45, 32, 18, 0.9);
+  border: 1px solid rgba(240, 164, 73, 0.85);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
